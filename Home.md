@@ -1,16 +1,15 @@
 YOYOW FAQ
 
-What is YOYOW?
-
+**What is YOYOW?**
 YOYOW is a blockchain-based question-and-answer platform , named from “You Own Your Own Words”. By rewarding content creators, YOYOW generates high quality content and develops community of knowledge.
 
-Compares to traditional platforms, why YOYOW is better?
+**Compares to traditional platforms, why YOYOW is better?**
 
-●Users on traditional platform get no monetary reward but in YOYOW, high quality content creators can earn from what they created
-●High quality content on traditional content platform tends to be buried by trash contents over time.  
-●The cost of managing a centralized traditional platform is high.
-●YOYOW encourages users to upvote and promote high quality contents and YOYOW rewards not only users that create contents but also users that upvote and promote contents.
-●YOYOW gives all users the power of voting and encourages the entire community to take part in management.
+Users on traditional platform get no monetary reward but in YOYOW, high quality content creators can earn from what they created.
+High quality content on traditional content platform tends to be buried by trash contents over time.  
+The cost of managing a centralized traditional platform is high.
+YOYOW encourages users to upvote and promote high quality contents and YOYOW rewards not only users that create contents but also users that upvote and promote contents.
+YOYOW gives all users the power of voting and encourages the entire community to take part in management.
 
 
 What are the most innovative features of YOYOW?
