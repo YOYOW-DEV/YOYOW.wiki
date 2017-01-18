@@ -1,64 +1,80 @@
-YOYOW FAQ
+YOYOW常见问题解答【FAQ】
 
-**What is YOYOW?**
-YOYOW is a blockchain-based question-and-answer platform , named from “You Own Your Own Words”. By rewarding content creators, YOYOW generates high quality content and develops community of knowledge.
+YOYOW是什么？
+YOYOW是一个基于区块链技术的内容创造和分享平台，通过奖励的方式沉淀有价值的内容，并籍此创建优质社区。
+YOYOW包含了区块链底层和在其之上运行的区块链版的知乎、雪球等产品。
+YOYOW的第一个产品是去中心化的问答+知识分享平台。
 
-**Compares to traditional platforms, why YOYOW is better?**
+相对于传统平台，YOYOW要解决哪些痛点？
+	用户产出内容却没有收益
+	社区容易水化
+	管理成本高昂
+	UGC内容无法共享
 
-Users on traditional platform get no monetary reward but in YOYOW, high quality content creators can earn from what they created.
-High quality content on traditional content platform tends to be buried by trash contents over time.  
-The cost of managing a centralized traditional platform is high.
-YOYOW encourages users to upvote and promote high quality contents and YOYOW rewards not only users that create contents but also users that upvote and promote contents.
-YOYOW gives all users the power of voting and encourages the entire community to take part in management.
+相对于传统平台,YOYOW有哪些独到之处？
+	基于区块链技术，透明记录权益流转。 
+	为内容贡献者提供奖励，鼓励用户筛选优质内容并为内容发掘和传播者提供奖励。
+	赋予用户投票权并参与社区治理，使得YOYOW成为一个真正意义上的DAO。
+	开放平台，授权第三方接入，为第三方提供通用账号服务和计价体系，构建UGC内容生态圈。 
 
+YOYOW有哪些新玩法？
+	设置文章投资模式鼓励用户发掘并传播优质内容：文章作者可以设定价格，用户根据内容决定是否投资，收益在作者和投资者之间分配。
+	自助发布广告，同时广告商发布高质量的广告可以获得用户赞赏，这会减少广告支出甚至盈利，鼓励优质广告并减少对用户的打扰。
+	提供现实预测等轻应用为代币使用提供场景。
 
-What are the most innovative features of YOYOW?
-●Articles can be set as investment mode to encourage  high quality content upvote and sharing, and the initial price is determinated by authors. If other users like the article and invest on the article, any potential profits coming from this article will be shared between  author and investors.  
-●Advertisers can reduce their cost by making high quality advertisement - if  advertisement upvoted by users, the cost will be reduced.
-●Light applications will add more scenarios for consuming tokens
+区块链是什么？
+区块链是一个分布式的，不可伪造的公共帐本。
+区块链技术可以用来以低成本提供高信用。在YOYOW项目中，区块链技术被用来维护一个透明的公共帐本，来记录和自动分发平台的权益。
+同时，和比特币一样，YOYOW的股份可以不依赖第三方自由转账和交易。
 
-Why YOYOW is blockchain based?
+YOYOW的业务逻辑是什么？
+可以把YOYOW看作是一个媒体平台，而代币相当于这个平台的股份。
+开发者和投资者都将拥有股份，除此之外，YOYOW还会将一部分权益分配给对平台建设有贡献的参与者包括内容创造及传播者等，用以激励优质内容的产出、传播，并扩大平台的影响力。
 
-Blockchain is a distributed database that maintains a continuously-growing list of ordered records — once recorded, the data in a block cannot be altered retroactively. This is what YOYOW needs as a content platform. 
-The business model of YOYOW
+参与者是如何取得收益的？贡献如何衡量？
+YOYOW平台每日释放出一定量的权益，参与者按照贡献比例分享这一部分权益。
+这部分权益按照预设的规则自动计算和分配，透明记录在区块链上，即使开发团队也无法伪造和篡改。
+有评价权的用户通过赞同\反对的模式来衡量内容的价值，该内容的传播者和其他贡献者也将按照一定的比例或规则分享这部分收益。 
 
-YOYOW can be looked as a media platform, and the tokens are actually the shares of the platform. A part of shares will be distributed to contributors, who are platform builders, content producers, diggers and promoters, to encourage users to produce more high quality content, thus attracting advertisers and content purchasers. All income of the platform will be distributed to share holders.
+股份的持有者有那些权益？
+类似于传统企业的股东，YOYOW股份持有者可以：
+1.分享系统的收益，包括广告收入和服务费等。
+2.选举理事会，理事会调节系统运行参数；某些重大的决定，需要股份持有者直接投票才能通过。
+和传统企业不同的是，投票和调节都是在区块链上实现的，并且是实时的。
 
-How the contribution is evaluated and how the profits are distributed?
+用户的评价权来自哪里？
+YOYOW平台会有不同的产品类型，评价权会按照相应的逻辑分配。
+总的来说，评价权有两种方式获得：
+1.持有平台权益[代币]，这种方式适合内容消费的产品。
+2.分配，这种方式适合内容评价的产品。
+被分配的评价权不可转让和交易，也有可能被修改数额或者收回。
 
-A fixed amount of tokens are released daily, and they are distributed among all users according to their contributions. The contribution evaluation mechanism is based on voting. To note that initial shares owned by developers' team will not participate the voting.    
-What are the rights and interests of shareholders?
-Similar to traditional corporations, shareholders have the right to:
-●Share all profits from platform income, including advertisement and content selling
-●The difference with traditional corporations is all the operations are transparent and in real time on blockchain, which is much more reliable . 
+YOYOW平台如何盈利？
+	广告，YOYOW作为一个媒体平台初具规模之后，就可以吸引广告商的参与。YOYOW会设定广告位并且按照算法给出价格，广告商需要消耗一定量的代币来展示广告。
+	系统收费，包含交易手续费，预测市场和游戏抽成等。
+	服务费，对授权接入的第三方平台收取服务费。
+以上设定会提升YOYOW股份的需求，并使所有YOYOW股份持有人获益。
 
-**What are the profit model of YOYOW?**
+YOYOW如何做到对内容的管控？
+1.违规内容可以从展示端移除。
+2.YOYOW用户可以通过投票的方式行使部分管理权。
+3.设定管理员，在某些情况下隐藏存储在区块链上的内容。
 
-As a decentralized autonomous corporation(DAC), YOYOW is designed to feed itself by:
-●Advertisements: Advertisers need to buy and burn YOYOW tokens to post their advertisement.
-●Transaction fees: trading, market prediction and internal gaming etc. will generates transaction fees.
-●Premium member service: YOYOW will provide value-added service such as system plug-ins. 
+YOYOW和Steemit有何异同？
+在底层上：都采用了石墨烯工具组作为开发平台
+在地域上：YOYOW专注于中文社区，Steemit影响力主要在英文社区。
+在产品逻辑上：一个是区块链版的reddit，一个是区块链版的知乎。
+YOYOW优化了筹码分配，并把股权和评判权分开。
 
-What about the content regulation?
-YOYOW is designed to obey laws, therefore, the content regulation is necessary. Specifically, YOYOW maintains the display of content by means of:
-●Illegal content will be recognized by certain algorithms and be filtered out on front-end.
-●Shareholders can downvote illegal content to make it not to be displayed on front-end.
-●Like witness system used by bitshares, yoyow has a similar system called "Council".The members of Council are elected by stakeholders of the platform. Except for generate blocks, etc. the Council also has the right of removing content from the blockchain if it violates the law. BUT the removal right can only be used when majority reached in the Council. 
+YOYOW的数据存储在什么地方？
+文本信息和链接存放在区块链上
+图片、视频、歌曲等资源既可以存放在中心化的服务器上，也可以通过ipfs网络存储以保证安全和隐私。我们已经尝试搭建了ipfs服务器，运行良好。
 
-What’s the difference between steemit and YOYOW?
+YOYOW是去中心化的吗？
+在内容管控上，YOYOW是中心化的。
+在股权记录上，YOYOW是去中心化的。
+在条件满足的情况下，YOYOW会逐步加大去中心化的程度。
 
-●For bottom layer implementation, both use Graphene toolkit.
-●YOYOW focus on Chinese community where the influence of Steemit is weak.
-●steemit is more like a blockchain version reddit, whereas YOYOW is more like a blockchain verison Quora.
-
-**How the data of YOYOW are saved?**
-All text and link information are saved on blockchain.
-Pictures, videos, songs are saved on centralized server. Also, IPFS network is another choice for better security and privacy.
- 
-**Is YOYOW decentralized?**
-In terms of content Compliance, YOYOW is centralized.
-In terms of shares distribution and managing, YOYOW is decentralized.
-After early stage, it will aim to gradually get decentralized to become a DAC.
-
-**How the tokens are distributed?**
-The details of total amount and distribution mechanism will be announced together with the ICO plan. After all tokens are distributed, the investors,  developers and content rewards will occupy 1/3, respectively. 
+YOYOW的权益是如何分配的，总量多少？
+代币的总量将会在ICO的时候公布。
+开发者和投资者的权益是固定的，内容激励部分由理事会决定每日的分配量。在代币全部分配完毕后，总体比例是投资者、开发者和内容奖励各占1/3。
