@@ -45,10 +45,10 @@ The distribution of WORDS are decided by the committee of YOYOW, possible ways o
 
 ### Structure of operation
 YOYOW is based on Graphene toolkit, but with a lot of improvements.
-1. The power of committee is better defined
-1. The DPOS witness rules are improved.
-1. Blacklist of shareholders is added
-1. System administrators is added
+* The power of committee is better defined
+* The DPOS witness rules are improved.1. 
+* Blacklist of shareholders is added
+* System administrators is added
 
 The election of committee and witness is critical to the fundamental interests of platform, therefore, fairness is the first priority.
 
@@ -56,9 +56,9 @@ As for some parameters adjustment which affect many factors or need complicated 
 
 ### The regulation of content
 Considering the high risk of media content in China, by design YOYOW has a hierarchical content regulation system to guarantee the compliance.
-1. The front-end and bottom layer database are separated, thus only the filtered content can be displayed.
-2. The illegal content can be edited by administrators on the level of blockchain.
-3. Reputation system will gradually be exploited, thus the behavior of common users can be hided.
+* The front-end and bottom layer database are separated, thus only the filtered content can be displayed.
+* The illegal content can be edited by administrators on the level of blockchain.
+* Reputation system will gradually be exploited, thus the behavior of common users can be hided.
 
 ### Centralized V.S. Decentralized
 From the perspective of the management architecture, some kind of centralization can be traced. It is a dilemma but certain degree of centralization is very necessary: 
@@ -97,12 +97,14 @@ A combination of VPoW(Virtual Proof of Work) and PoF(Proof of Flow) is exploited
 The benefit of VPoW are:
 * Ease the selling pressure of content producers.
 * A sustainable way to raise fund for development, and the newly raised fund is dynamically balanced depending on the acceptance of the product.
+
 There is a maximum dilution rate for shares distribution but there is no minimum value. The dilution rate could be adjusted flexibly by shareholders, as well as many others parameters like the maximum income of each post. Also, the committee will take part in the system administration.  
 
 ### Roadmap
 Development team will finish and open source the following modules:
 1. YOYOW blockchain underlying architecture
-2. Demonstration module:
+2. Demonstration module
+
 First product will be a Quora-like module based on blockchain.
 
 More replication and marketing will be launched when these two products become mature.
