@@ -57,8 +57,8 @@ As for some parameters adjustment which affect many factors or need complicated 
 ### The regulation of content
 Considering the high risk of media content in China, by design YOYOW has a hierarchical content regulation system to guarantee the compliance.
 * The front-end and bottom layer database are separated, thus only the filtered content can be displayed.
-* The illegal content can be edited by administrators on the level of blockchain.
-* Reputation system will gradually be exploited, thus the behavior of common users can be hided.
+* The illegal content can be hided by administrators on the level of blockchain.
+* Reputation system will gradually be exploited, thus the behavior of common users can be guided.
 
 ### Centralized V.S. Decentralized
 From the perspective of the management architecture, some kind of centralization can be traced. It is a dilemma but certain degree of centralization is very necessary: 
@@ -80,7 +80,7 @@ Third party communities can take advantage of YOYOW’s by transfer their conten
 
 **Token days:** To improve the user experience, the concept of “token days” will be exploited. 
 
-Reputation system：Reputation system is brought up to protect the compliance of YOYOW platform.
+**Reputation system**：Reputation system is brought up to protect the compliance of YOYOW platform.
 * If a user breaked the rule, his/her honor point on YOYOW will be affected, thus the power of voting is degraded.
 * If the reputation of a user is at a very low level, he will lose the ability to profit from YOYOW, unless he spends much time on recovering his reputation points.
 
