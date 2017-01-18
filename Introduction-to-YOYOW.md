@@ -1,9 +1,11 @@
 ### What is YOYOW?
-YOYOW is a blockchain-based question-and-answer platform , named from “You Own Your Own Words”. By rewarding content creators, YOYOW generates high quality content and develops community of knowledge.
+YOYOW is a blockchain based media content producing and sharing platform , named from “You Own Your Own Words”. By rewarding content creators, YOYOW generates high quality content and develops community of knowledge.
 
 On YOYOW, the standard to evaluate the contributions of users (including platform builders, content producers and participants) is the value of bringing traffic to the platform. According to this criteria of assessment, YOYOW offers monetary and equity stake rewards.
 
 The vision of YOYOW is to make the knowledge worth more, thus to inspire people to create high quality content. 
+
+The first product of YOYOW will be a question-and-answer platform.
 
 ### The market position of YOYOW
 * YOYOW is a media platform
